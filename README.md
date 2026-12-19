@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=210&section=header&text=AWOUGNO%20KOFI%20YOSUA&fontSize=36&fontColor=FFFFFF&fontAlignY=38&desc=Applied%20Mathematics%20Researcher%20%7C%20Full-Stack%20Software%20Engineer&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0284C7&height=210&section=header&text=AWOUGNO%20KOFI%20YOSUA&fontSize=36&fontColor=FFFFFF&fontAlignY=38&desc=Applied%20Mathematics%20Researcher%20%7C%20Full-Stack%20Developer%20%7C%20Data%20Scientist&descSize=16&descAlignY=60&animation=fadeIn" width="100%" alt="Header Banner" />
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1000&color=0284C7&center=true&vCenter=true&width=780&lines=MS+in+Mathematics+%40+COMSATS+University+Islamabad;Fluid+Mechanics+%7C+Mathematical+Epidemiology+%7C+Numerical+Analysis;Full-Stack+Engineering+%3A+FastAPI%2C+React%2C+PostgreSQL%2C+Redis%2C+Docker;Bilingual+Mathematics+Educator+(English+%2F+French)" alt="Animated Subtitle" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3200&pause=1000&color=0284C7&center=true&vCenter=true&width=780&lines=MS+in+Mathematics+%40+COMSATS+University+Islamabad;Fluid+Mechanics+%7C+Mathematical+Epidemiology+%7C+Numerical+Analysis;Full-Stack+Engineering+%3A+FastAPI%2C+Laravel%2C+React%2C+PostgreSQL%2C+MySQL;Data+Science+%26+Analytics+%3A+Python%2C+SQL%2C+Scikit-Learn%2C+Deep+Learning" alt="Animated Subtitle" />
 </div>
 
 <p align="center">
@@ -51,8 +51,8 @@ Design and benchmarking of explicit and stabilized Runge-Kutta integrators (from
 $$y_{n+1} = y_n + \frac{h}{6}(k_1 + 2k_2 + 2k_3 + k_4)$$
 
 $$\begin{aligned}
-k_1 &= f(t_n, y_n),\  & k_2 &= f(t_n + \frac{h}{2}, y_n + \frac{h}{2}k_1) \\
-k_3 &= f(t_n + \frac{h}{2},   y_n + \frac{h}{2}k_2), &  \ k_4 &= f(t_n + h, y_n + h k_3)
+k_1 &= f(t_n, y_n),\  & k_2 &= f\!\left(t_n + \frac{h}{2}, y_n + \frac{h}{2}k_1\right) \\
+k_3 &= f\!\left(t_n + \frac{h}{2},   y_n + \frac{h}{2}k_2\right), &  \ k_4 &= f(t_n + h, y_n + h k_3)
 \end{aligned}$$
 
 ---
@@ -77,13 +77,12 @@ k_3 &= f(t_n + \frac{h}{2},   y_n + \frac{h}{2}k_2), &  \ k_4 &= f(t_n + h, y_n 
 
 **Languages & Scientific Typesetting**  
 ![Python](https://img.shields.io/badge/Python-0F172A?style=flat-square&logo=python&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-1E3A8A?style=flat-square&logo=mathworks&logoColor=white)
 ![LaTeX](https://img.shields.io/badge/LaTeX-0284C7?style=flat-square&logo=latex&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-0F172A?style=flat-square&logo=javascript&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-1E3A8A?style=flat-square&logo=postgresql&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-0284C7?style=flat-square&logo=php&logoColor=white)
 
-**Scientific Computing, Deep Learning & Data Analysis**  
+**Data Science, Deep Learning & Data Analysis**  
 ![NumPy](https://img.shields.io/badge/NumPy-0F172A?style=flat-square&logo=numpy&logoColor=white)
 ![SciPy](https://img.shields.io/badge/SciPy-1E3A8A?style=flat-square&logo=scipy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-0284C7?style=flat-square&logo=pandas&logoColor=white)
@@ -93,7 +92,7 @@ k_3 &= f(t_n + \frac{h}{2},   y_n + \frac{h}{2}k_2), &  \ k_4 &= f(t_n + h, y_n 
 ![Seaborn](https://img.shields.io/badge/Seaborn-0F172A?style=flat-square&logo=python&logoColor=white)
 ![Jupyter](https://img.shields.io/badge/Jupyter-1E3A8A?style=flat-square&logo=jupyter&logoColor=white)
 
-**Backend, Frontend & Databases**  
+**Frontend, Backend & Databases**  
 ![FastAPI](https://img.shields.io/badge/FastAPI-0F172A?style=flat-square&logo=fastapi&logoColor=white)
 ![React](https://img.shields.io/badge/React-1E3A8A?style=flat-square&logo=react&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0284C7?style=flat-square&logo=postgresql&logoColor=white)
@@ -120,6 +119,30 @@ k_3 &= f(t_n + \frac{h}{2},   y_n + \frac{h}{2}k_2), &  \ k_4 &= f(t_n + h, y_n 
       End-to-end web and mobile real estate marketplace for Lomé, Togo featuring neighborhood/budget search, GPS property pinning, verification trust badges, real-time multimedia messaging, and OTP anti-spam protection deployed on Azure Ubuntu LTS.
     </td>
     <td width="50%" valign="top">
+      <strong><a href="https://github.com/awougno-kofi-josue/library-archive-platform">library-archive-platform</a></strong><br/>
+      <em>Full-Stack Engineering | PHP, Laravel, React, MySQL</em><br/><br/>
+      Digital library and document archive management system (<a href="https://github.com/awougno-kofi-josue/library-archive-frontend">Frontend Client</a> | <a href="https://kofi-portfolio.pages.dev/">Live Portfolio</a>).
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/awougno-kofi-josue/credit-card-fraud-detection">credit-card-fraud-detection</a></strong><br/>
+      <em>Data Science &amp; ML Engineering | Python, Scikit-Learn, PostgreSQL, FastAPI</em><br/><br/>
+      Leak-free fraud detection pipeline on 284,807 transactions with cost-sensitive threshold optimization, PostgreSQL analytics &amp; drift monitoring, interactive dashboard, and FastAPI scoring endpoint.
+    </td>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/awougno-kofi-josue/telco-customer-churn">telco-customer-churn</a></strong><br/>
+      <em>Data Analysis &amp; Predictive Modeling | Python, Scikit-Learn, SQL</em><br/><br/>
+      End-to-end churn prediction combining exploratory data analysis, feature engineering, imbalanced classification, retention cost analysis, and interactive reporting.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong><a href="https://github.com/awougno-kofi-josue/TikTok-Claim-vs-Opinion-Classifier">TikTok-Claim-vs-Opinion-Classifier</a></strong><br/>
+      <em>NLP &amp; Machine Learning | Python, Scikit-Learn</em><br/><br/>
+      End-to-end Natural Language Processing classification pipeline distinguishing verifiable factual claims from subjective opinions in video transcripts.
+    </td>
+    <td width="50%" valign="top">
       <strong><a href="https://github.com/awougno-kofi-josue/togo-malaria-itn-model">togo-malaria-itn-model</a></strong><br/>
       <em>Mathematical Epidemiology | Python, NumPy, SciPy, RK4</em><br/><br/>
       Dynamical simulations, global stability verification, and Bayesian calibration scaffolding for Ross-Macdonald malaria transmission with insecticide-treated net interventions.
@@ -137,21 +160,9 @@ k_3 &= f(t_n + \frac{h}{2},   y_n + \frac{h}{2}k_2), &  \ k_4 &= f(t_n + h, y_n 
       Algorithmic implementations of the Simplex method for linear programming, Gradient Descent optimization, and iterative root-finding solvers.
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/awougno-kofi-josue/TikTok-Claim-vs-Opinion-Classifier">TikTok-Claim-vs-Opinion-Classifier</a></strong><br/>
-      <em>NLP &amp; Machine Learning | Python, Scikit-Learn</em><br/><br/>
-      End-to-end Natural Language Processing classification pipeline distinguishing verifiable factual claims from subjective opinions in video transcripts.
-    </td>
-    <td width="50%" valign="top">
-      <strong><a href="https://github.com/awougno-kofi-josue/library-archive-platform">library-archive-platform</a></strong><br/>
-      <em>Full-Stack Engineering | Laravel, React, SQL</em><br/><br/>
-      Digital library and document archive management system (<a href="https://github.com/awougno-kofi-josue/library-archive-frontend">Frontend Client</a> | <a href="https://kofi-portfolio.pages.dev/">Live Portfolio</a>).
-    </td>
-  </tr>
 </table>
 
-
+---
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0284C7,50:1E3A8A,100:0F172A&height=110&section=footer" width="100%" alt="Footer Wave" />
