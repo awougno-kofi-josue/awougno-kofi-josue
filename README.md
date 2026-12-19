@@ -11,6 +11,8 @@
   <a href="https://novahealthtech.com"><img src="https://img.shields.io/badge/Nova_Health_Tech-novahealthtech.com-1E3A8A?style=for-the-badge" alt="Nova Health Tech" /></a>
   <a href="https://chezmoitogo.tech/"><img src="https://img.shields.io/badge/ChezmoiTogo-chezmoitogo.tech-0284C7?style=for-the-badge" alt="ChezmoiTogo" /></a>
   <a href="mailto:kofiyosuaawougno@gmail.com"><img src="https://img.shields.io/badge/Email-kofiyosuaawougno%40gmail.com-0F172A?style=for-the-badge" alt="Email" /></a>
+    <a href="https://orcid.org/0009-0004-1333-3557"><img src="https://img.shields.io/badge/ORCID-0009--0004--1333--3557-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
+
 </p>
 
 <p align="center">
